@@ -1,0 +1,7 @@
+#include <windows.h>
+
+// 程序图标（同时作为 exe 文件图标和任务栏图标）
+// 必须用数字 ID：Explorer 只认「数字 ID 最小」的图标组，
+// 若这里写成未定义的标识符，rc.exe 会把它当成字符串名，Explorer 会忽略并回退到旧/默认图标。
+#define IDI_APPICON 101
+IDI_APPICON ICON "app.ico"

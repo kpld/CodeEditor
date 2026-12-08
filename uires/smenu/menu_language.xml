@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 tools/gen_langdef2.py 生成；菜单 id = 1400 + g_langs 下标 -->
+<menuRoot itemHeight="24" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1400" text="纯文本" />
+  <sep />
+  <menuItem text="常用">
+    <menuItem id="1401" text="C / C++" />
+    <menuItem id="1402" text="C#" />
+    <menuItem id="1403" text="Java" />
+    <menuItem id="1404" text="JavaScript" />
+    <menuItem id="1405" text="TypeScript" />
+    <menuItem id="1447" text="Go" />
+    <menuItem id="1426" text="Rust" />
+    <menuItem id="1452" text="Zig" />
+    <menuItem id="1448" text="Swift" />
+    <menuItem id="1449" text="Kotlin" />
+    <menuItem id="1450" text="Scala" />
+    <menuItem id="1451" text="Dart" />
+    <menuItem id="1410" text="Python" />
+    <menuItem id="1425" text="Ruby" />
+    <menuItem id="1409" text="PHP" />
+    <menuItem id="1417" text="Perl" />
+    <menuItem id="1412" text="Lua" />
+    <menuItem id="1436" text="R / S" />
+    <menuItem id="1435" text="MATLAB" />
+  </menuItem>
+  <menuItem text="系统 / 脚本">
+    <menuItem id="1413" text="Shell (Bash)" />
+    <menuItem id="1414" text="批处理 (Batch)" />
+    <menuItem id="1415" text="PowerShell" />
+    <menuItem id="1416" text="Visual Basic" />
+    <menuItem id="1437" text="Tcl/Tk" />
+    <menuItem id="1431" text="Erlang" />
+    <menuItem id="1433" text="Haskell" />
+    <menuItem id="1434" text="Lisp / Scheme" />
+    <menuItem id="1446" text="OCaml" />
+    <menuItem id="1445" text="Nim" />
+    <menuItem id="1430" text="D" />
+    <menuItem id="1428" text="Ada" />
+    <menuItem id="1432" text="Fortran" />
+    <menuItem id="1440" text="COBOL" />
+    <menuItem id="1418" text="Pascal / Delphi" />
+    <menuItem id="1429" text="汇编 (ASM)" />
+    <menuItem id="1468" text="AutoIt" />
+    <menuItem id="1469" text="Crontab" />
+  </menuItem>
+  <menuItem text="Web / 标记">
+    <menuItem id="1407" text="HTML" />
+    <menuItem id="1408" text="XML" />
+    <menuItem id="1456" text="SVG" />
+    <menuItem id="1406" text="CSS" />
+    <menuItem id="1424" text="JSON" />
+    <menuItem id="1427" text="YAML" />
+    <menuItem id="1423" text="Markdown" />
+    <menuItem id="1444" text="CoffeeScript" />
+    <menuItem id="1441" text="LaTeX / TeX" />
+    <menuItem id="1453" text="Vue SFC" />
+  </menuItem>
+  <menuItem text="数据 / 配置">
+    <menuItem id="1411" text="SQL" />
+    <menuItem id="1422" text="INI / 配置文件" />
+    <menuItem id="1455" text="TOML" />
+    <menuItem id="1454" text="Protocol Buffers" />
+    <menuItem id="1421" text="Diff / Patch" />
+    <menuItem id="1419" text="Makefile" />
+    <menuItem id="1420" text="CMake" />
+    <menuItem id="1442" text="NSIS" />
+    <menuItem id="1443" text="Inno Setup" />
+    <menuItem id="1457" text="Apache / Nginx 配置" />
+    <menuItem id="1458" text="Windows 注册表" />
+    <menuItem id="1459" text="gettext PO" />
+    <menuItem id="1460" text="编译错误列表" />
+    <menuItem id="1467" text="ASN.1" />
+  </menuItem>
+  <menuItem text="硬件 / 固件">
+    <menuItem id="1439" text="Verilog" />
+    <menuItem id="1438" text="VHDL" />
+    <menuItem id="1461" text="Intel HEX" />
+    <menuItem id="1462" text="Motorola S-record" />
+  </menuItem>
+  <menuItem text="文档 / 方言 / 其它">
+    <menuItem id="1463" text="BibTeX" />
+    <menuItem id="1464" text="TeX" />
+    <menuItem id="1465" text="T-SQL (MSSQL)" />
+    <menuItem id="1466" text="MySQL 方言" />
+    <menuItem id="1470" text="PostScript" />
+    <menuItem id="1471" text="POV-Ray" />
+  </menuItem>
+</menuRoot>

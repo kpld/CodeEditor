@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resource>
+  <UIDEF>
+    <file name="XML_INIT" path="uidef\init.xml" />
+  </UIDEF>
+  <layout>
+    <file name="xml_main_wnd" path="layout\xml_main_wnd.xml" />
+    <file name="dlg_find" path="layout\dlg_find.xml" />
+    <file name="dlg_input" path="layout\dlg_input.xml" />
+    <file name="XML_ABOUT" path="layout\about.xml" />
+  </layout>
+  <values>
+    <file name="string" path="values\string.xml" />
+    <file name="color" path="values\color.xml" />
+    <file name="skin" path="values\skin.xml" />
+  </values>
+  <lang>
+    <file name="zh" path="lang\lang_zh.xml" />
+    <file name="en" path="lang\lang_en.xml" />
+  </lang>
+  <smenu>
+    <file name="menu_file" path="smenu\menu_file.xml" />
+    <file name="menu_edit" path="smenu\menu_edit.xml" />
+    <file name="menu_search" path="smenu\menu_search.xml" />
+    <file name="menu_view" path="smenu\menu_view.xml" />
+    <file name="menu_language" path="smenu\menu_language.xml" />
+    <file name="menu_encoding" path="smenu\menu_encoding.xml" />
+    <file name="menu_help" path="smenu\menu_help.xml" />
+    <file name="menu_tabclose" path="smenu\menu_tabclose.xml" />
+    <file name="menu_tablist" path="smenu\menu_tablist.xml" />
+  </smenu>
+  <ICON>
+    <file name="ICON_APP" path="image\app.ico" />
+  </ICON>
+  <svg>
+    <file name="tb_icons" path="svg\tb_icons.svg" />
+    <file name="tb_icons_dark" path="svg\tb_icons_dark.svg" />
+    <file name="tb_sep" path="svg\tb_sep.svg" />
+    <file name="app_icon" path="svg\app_icon.svg" />
+    <file name="btn_min_dark" path="svg\btn_min_dark.svg" />
+    <file name="btn_max_dark" path="svg\btn_max_dark.svg" />
+    <file name="btn_restore_dark" path="svg\btn_restore_dark.svg" />
+    <file name="btn_close_dark" path="svg\btn_close_dark.svg" />
+    <file name="menu_skin_dark" path="svg\menu_skin_dark.svg" />
+    <file name="menu_sep_dark" path="svg\menu_sep_dark.svg" />
+    <file name="menu_check_dark" path="svg\menu_check_dark.svg" />
+    <file name="menu_arrow_dark" path="svg\menu_arrow_dark.svg" />
+    <file name="scrollbar_dark" path="svg\scrollbar_dark.svg" />
+  </svg>
+</resource>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SOUI name="xml_main_wnd" title="CodeEditor" width="1120" height="720"
+      resizable="1" minsize="760,480" margin="5,5,5,5" trCtx="codeeditor"
+      bigIcon="ICON_APP:48" smallIcon="ICON_APP:16">
+  <root colorBkgnd="#F0F0F0" colorBorder="#B4B4B4" margin="1,1,1,1" font="face:微软雅黑,size:15">
+    <window name="main_body" layout="vbox" size="-2,-2" colorBkgnd="#F0F0F0">
+
+      <!-- ================= 标题栏 ================= -->
+      <caption name="main_caption" size="-2,32" layout="hbox" gravity="center" interval="6" padding="8,0,0,0" colorBkgnd="#F0F0F0">
+        <img skin="skin_app_icon" iconIndex="0" size="16,16" />
+        <text name="txt_caption" size="0,-2" weight="1"
+              align="left" valign="middle" colorText="#1f2937" font="face:SimSun,size:13">CodeEditor</text>
+        <!-- 窗口按钮用 Segoe MDL2 Assets 的字形，不用位图/SVG 图标：
+             字形是矢量，任何 DPI 下 1px 线条都是实心的；位图会被缩放插值，看着发虚 -->
+        <button id="4001" name="btn_min" size="44,32" focusable="0" skin="skin_caption_btn"
+                font="face:Segoe MDL2 Assets,size:10" colorText="#3a3f45" tip="最小化">&#xE921;</button>
+        <window size="44,32">
+          <button id="4002" name="btn_max" pos="0,0" size="44,32" focusable="0" skin="skin_caption_btn"
+                  font="face:Segoe MDL2 Assets,size:10" colorText="#3a3f45" tip="最大化">&#xE922;</button>
+          <button id="4003" name="btn_restore" pos="0,0" size="44,32" focusable="0" skin="skin_caption_btn"
+                  font="face:Segoe MDL2 Assets,size:10" colorText="#3a3f45" tip="向下还原" show="0">&#xE923;</button>
+        </window>
+        <button id="4004" name="btn_close" size="44,32" focusable="0" skin="skin_caption_close"
+                font="face:Segoe MDL2 Assets,size:10" colorText="#3a3f45" tip="关闭">&#xE8BB;</button>
+      </caption>
+
+      <!-- ================= 菜单栏 ================= -->
+      <menubar id="3001" name="main_menu" size="-2,26" useMenuEx="1" colorBkgnd="#F0F0F0">
+        <btnstyle skin="_skin.sys.list.item" colorText="#333333" padding="2" />
+        <menus>
+          <menuItem src="SMENU:menu_file">文件(&amp;F)</menuItem>
+          <menuItem src="SMENU:menu_edit">编辑(&amp;E)</menuItem>
+          <menuItem src="SMENU:menu_search">搜索(&amp;S)</menuItem>
+          <menuItem src="SMENU:menu_view">视图(&amp;V)</menuItem>
+          <menuItem src="SMENU:menu_language">语言(&amp;L)</menuItem>
+          <menuItem src="SMENU:menu_encoding">编码(&amp;N)</menuItem>
+          <menuItem src="SMENU:menu_help">帮助(&amp;H)</menuItem>
+        </menus>
+      </menubar>
+
+      <!-- ================= 工具栏 ================= -->
+      <toolbar id="3002" name="main_toolbar" size="-2,38" skin="skin_tb_btn"
+               iconSkin="skin_tb_icons" sepSkin="skin_tb_sep" colorBkgnd="#F0F0F0"
+               display="0" colorText="#333333" colorTextDisable="#B0B0B0">
+        <data>
+          <item id="1001" iconIndex="0" tip="新建" />
+          <item id="1002" iconIndex="1" tip="打开" />
+          <item id="1004" iconIndex="2" tip="保存" />
+          <sep />
+          <item id="1101" iconIndex="3" tip="撤销" />
+          <item id="1102" iconIndex="4" tip="重做" />
+          <sep />
+          <item id="1103" iconIndex="5" tip="剪切" />
+          <item id="1104" iconIndex="6" tip="复制" />
+          <item id="1105" iconIndex="7" tip="粘贴" />
+          <sep />
+          <item id="1201" iconIndex="8" tip="查找" />
+          <item id="1204" iconIndex="9" tip="替换" />
+          <sep />
+          <item id="1302" iconIndex="10" tip="自动换行" />
+          <item id="1301" iconIndex="11" tip="显示行号" />
+        </data>
+      </toolbar>
+
+      <!-- ================= 标签页 + 编辑器 ================= -->
+      <!-- 标签头那一行的右端 66px 留给 ◀/▶/▾ 三个按钮：tabctrl 仍占满整行，
+           STabCtrlEx 在绘制后把按钮区盖干净，保证标签永不与按钮文字重叠；
+           连续新建到最后一项时由 EnsureTabVisible 自动左移。 -->
+      <window name="tabbar_wrap" size="-2,0" weight="1" colorBkgnd="#F0F0F0">
+        <tabctrl_ex id="3003" name="main_tab" pos="0,0,-0,-0" focusable="0"
+                 tabHeight="26" tabWidth="-1" tabInterSize="2" textPadding="5,0"
+                 text-x="10" text-y="0"
+                 tabSkin="_skin.sys.tab.header" frameSkin="_skin.sys.tab.page"
+                 colorBkgnd="#F0F0F0" colorText="#333333" />
+        <button name="tab_scroll_left" pos="-66,0" size="22,26" skin="skin_caption_btn" focusable="0"
+                colorText="#3a3f45" tip="查看左侧的标签"
+                font="size:12">&#9664;</button>
+        <button name="tab_scroll_right" pos="-44,0" size="22,26" skin="skin_caption_btn" focusable="0"
+                colorText="#3a3f45" tip="查看右侧的标签"
+                font="size:12">&#9654;</button>
+        <button name="tab_list_files" pos="-22,0" size="22,26" skin="skin_caption_btn" focusable="0"
+                colorText="#3a3f45" tip="打开的文件列表"
+                font="size:12">&#9776;</button>
+      </window>
+
+      <!-- ================= 状态栏 ================= -->
+      <!-- display="0"：隐藏时不参与 vbox 测量，避免出现一条 24px 空白占位 -->
+      <window name="status_bar" size="-2,24" layout="hbox" gravity="center" interval="10" colorBkgnd="#F0F0F0"
+              padding="10,0,10,0" display="0">
+        <text name="txt_pos" text="行 1, 列 1" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_sel" text="选中 0" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_len" text="长度 0" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <window size="0,0" weight="1" />
+        <text name="txt_enc" text="UTF-8" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_eol" text="CRLF" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_lang" text="纯文本" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_mode" text="INS" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+        <text name="txt_zoom" text="100%" size="-1,-2" align="left" valign="middle" colorText="#555555" />
+      </window>
+
+    </window>
+  </root>
+</SOUI>

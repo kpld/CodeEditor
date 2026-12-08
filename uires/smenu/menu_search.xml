@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1201" text="查找..." />
+  <menuItem id="1204" text="替换..." />
+  <sep />
+  <menuItem id="1202" text="查找下一个" />
+  <menuItem id="1203" text="查找上一个" />
+  <sep />
+  <menuItem id="1205" text="转到行..." />
+  <sep />
+  <menuItem id="1206" text="标记全部匹配" />
+</menuRoot>

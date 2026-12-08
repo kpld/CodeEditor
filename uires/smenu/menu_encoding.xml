@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1501" text="UTF-8" />
+  <menuItem id="1502" text="UTF-8 with BOM" />
+  <menuItem id="1503" text="ANSI (本地代码页)" />
+  <menuItem id="1504" text="UTF-16 LE" />
+  <menuItem id="1505" text="UTF-16 BE" />
+  <sep />
+  <menuItem id="1506" text="换行符转换为 CRLF (Windows)" />
+  <menuItem id="1507" text="换行符转换为 LF (Unix)" />
+  <menuItem id="1508" text="换行符转换为 CR (Mac)" />
+</menuRoot>

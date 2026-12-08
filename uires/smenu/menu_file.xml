@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1001" text="新建" />
+  <menuItem id="1002" text="打开..." />
+  <menuItem id="1003" text="重新载入" />
+  <sep />
+  <menuItem id="1004" text="保存" />
+  <menuItem id="1005" text="另存为..." />
+  <menuItem id="1006" text="全部保存" />
+  <sep />
+  <menuItem id="1007" text="关闭" />
+  <menuItem id="1008" text="关闭全部" />
+  <menuItem id="1009" text="关闭其他" />
+  <sep />
+  <menuItem id="1010" text="打开所在目录" />
+  <sep />
+  <menuItem id="1099" text="退出" />
+</menuRoot>

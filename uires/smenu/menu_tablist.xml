@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 「标签栏 ▾ 文件列表」用菜单模板：条目运行时 AppendMenu 添加，这里只给根节点。 -->
+<menuRoot itemHeight="26" textOffset="8" iconBarWidth="24" iconSkin=""
+          maxWidth="360" minWidth="160" margin="2,2,2,2">
+</menuRoot>

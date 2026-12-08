@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1101" text="撤销" />
+  <menuItem id="1102" text="恢复" />
+  <sep />
+  <menuItem id="1103" text="剪切" />
+  <menuItem id="1104" text="复制" />
+  <menuItem id="1105" text="粘贴" />
+  <menuItem id="1106" text="删除" />
+  <sep />
+  <menuItem id="1107" text="全选" />
+  <sep />
+  <menuItem id="1108" text="复制当前行" />
+  <menuItem id="1109" text="删除当前行" />
+  <menuItem id="1110" text="当前行上移" />
+  <menuItem id="1111" text="当前行下移" />
+  <sep />
+  <menuItem id="1112" text="切换行注释" />
+  <menuItem id="1113" text="块注释 / 取消块注释" />
+  <sep />
+  <menuItem id="1114" text="转为大写" />
+  <menuItem id="1115" text="转为小写" />
+  <sep />
+  <menuItem id="1116" text="增加缩进" />
+  <menuItem id="1117" text="减少缩进" />
+  <menuItem id="1118" text="清理行尾空格" />
+</menuRoot>

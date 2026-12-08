@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 英文翻译表：source 必须与运行时字符串完全一致（& -> &amp;，Tab -> &#9;，换行 -> &#10;）。 -->
+<language name="en">
+  <context>
+    <message><source>关于 CodeEditor</source><translation>About CodeEditor</translation></message>
+    <message><source>关闭</source><translation>Close</translation></message>
+    <message><source>基于 SOUI4 + Scintilla 的代码编辑器</source><translation>Code editor based on SOUI4 + Scintilla</translation></message>
+    <message><source>支持 71 种语言的语法高亮、查找替换、多标签、多编码读写与浅色/深色两套配色。</source><translation>Syntax highlighting for 71 languages, find/replace, multi-tab, multi-encoding I/O, and light/dark themes.</translation></message>
+    <message><source>查找</source><translation>Find</translation></message>
+    <message><source>查找内容：</source><translation>Find what:</translation></message>
+    <message><source>替换为：</source><translation>Replace with:</translation></message>
+    <message><source>区分大小写</source><translation>Match case</translation></message>
+    <message><source>全字匹配</source><translation>Match whole word</translation></message>
+    <message><source>正则表达式</source><translation>Regular expression</translation></message>
+    <message><source>查找下一个</source><translation>Find Next</translation></message>
+    <message><source>查找上一个</source><translation>Find Previous</translation></message>
+    <message><source>替换</source><translation>Replace</translation></message>
+    <message><source>全部替换</source><translation>Replace All</translation></message>
+    <message><source>输入</source><translation>Input</translation></message>
+    <message><source>内容：</source><translation>Text:</translation></message>
+    <message><source>确定</source><translation>OK</translation></message>
+    <message><source>取消</source><translation>Cancel</translation></message>
+    <message><source>最小化</source><translation>Minimize</translation></message>
+    <message><source>最大化</source><translation>Maximize</translation></message>
+    <message><source>向下还原</source><translation>Restore Down</translation></message>
+    <message><source>新建</source><translation>New</translation></message>
+    <message><source>打开</source><translation>Open</translation></message>
+    <message><source>保存</source><translation>Save</translation></message>
+    <message><source>撤销</source><translation>Undo</translation></message>
+    <message><source>重做</source><translation>Redo</translation></message>
+    <message><source>剪切</source><translation>Cut</translation></message>
+    <message><source>复制</source><translation>Copy</translation></message>
+    <message><source>粘贴</source><translation>Paste</translation></message>
+    <message><source>自动换行</source><translation>Word Wrap</translation></message>
+    <message><source>显示行号</source><translation>Show Line Numbers</translation></message>
+    <message><source>显示工具栏(&amp;T)</source><translation>Show &amp;toolbar</translation></message>
+    <message><source>显示状态栏(&amp;S)</source><translation>Show &amp;status bar</translation></message>
+    <message><source>行 1, 列 1</source><translation>Line 1, Col 1</translation></message>
+    <message><source>选中 0</source><translation>Sel 0</translation></message>
+    <message><source>长度 0</source><translation>Length 0</translation></message>
+    <message><source>纯文本</source><translation>Plain Text</translation></message>
+    <message><source>文件(&amp;F)</source><translation>&amp;File</translation></message>
+    <message><source>编辑(&amp;E)</source><translation>&amp;Edit</translation></message>
+    <message><source>搜索(&amp;S)</source><translation>&amp;Search</translation></message>
+    <message><source>视图(&amp;V)</source><translation>&amp;View</translation></message>
+    <message><source>语言(&amp;L)</source><translation>&amp;Language</translation></message>
+    <message><source>编码(&amp;N)</source><translation>&amp;Encoding</translation></message>
+    <message><source>帮助(&amp;H)</source><translation>&amp;Help</translation></message>
+    <message><source>恢复</source><translation>Redo</translation></message>
+    <message><source>删除</source><translation>Delete</translation></message>
+    <message><source>全选</source><translation>Select All</translation></message>
+    <message><source>复制当前行</source><translation>Duplicate Current Line</translation></message>
+    <message><source>删除当前行</source><translation>Delete Current Line</translation></message>
+    <message><source>当前行上移</source><translation>Move Current Line Up</translation></message>
+    <message><source>当前行下移</source><translation>Move Current Line Down</translation></message>
+    <message><source>切换行注释</source><translation>Toggle Line Comment</translation></message>
+    <message><source>块注释 / 取消块注释</source><translation>Block Comment / Uncomment</translation></message>
+    <message><source>转为大写</source><translation>Convert to Uppercase</translation></message>
+    <message><source>转为小写</source><translation>Convert to Lowercase</translation></message>
+    <message><source>增加缩进</source><translation>Increase Indent</translation></message>
+    <message><source>减少缩进</source><translation>Decrease Indent</translation></message>
+    <message><source>清理行尾空格</source><translation>Trim Trailing Spaces</translation></message>
+    <message><source>ANSI (本地代码页)</source><translation>ANSI (local code page)</translation></message>
+    <message><source>换行符转换为 CRLF (Windows)</source><translation>Convert EOL to CRLF (Windows)</translation></message>
+    <message><source>换行符转换为 LF (Unix)</source><translation>Convert EOL to LF (Unix)</translation></message>
+    <message><source>换行符转换为 CR (Mac)</source><translation>Convert EOL to CR (Mac)</translation></message>
+    <message><source>打开...</source><translation>Open...</translation></message>
+    <message><source>重新载入</source><translation>Reload</translation></message>
+    <message><source>另存为...</source><translation>Save As...</translation></message>
+    <message><source>全部保存</source><translation>Save All</translation></message>
+    <message><source>关闭全部</source><translation>Close All</translation></message>
+    <message><source>关闭其他</source><translation>Close Others</translation></message>
+    <message><source>关闭 %s</source><translation>Close %s</translation></message>
+    <message><source>打开所在目录</source><translation>Open Containing Folder</translation></message>
+    <message><source>退出</source><translation>Exit</translation></message>
+    <message><source>常用</source><translation>Common</translation></message>
+    <message><source>系统 / 脚本</source><translation>System / Script</translation></message>
+    <message><source>批处理 (Batch)</source><translation>Batch</translation></message>
+    <message><source>汇编 (ASM)</source><translation>Assembly (ASM)</translation></message>
+    <message><source>Web / 标记</source><translation>Web / Markup</translation></message>
+    <message><source>数据 / 配置</source><translation>Data / Config</translation></message>
+    <message><source>INI / 配置文件</source><translation>INI / Config Files</translation></message>
+    <message><source>Apache / Nginx 配置</source><translation>Apache / Nginx Config</translation></message>
+    <message><source>Windows 注册表</source><translation>Windows Registry</translation></message>
+    <message><source>编译错误列表</source><translation>Compiler Error List</translation></message>
+    <message><source>硬件 / 固件</source><translation>Hardware / Firmware</translation></message>
+    <message><source>文档 / 方言 / 其它</source><translation>Docs / Dialects / Others</translation></message>
+    <message><source>MySQL 方言</source><translation>MySQL Dialect</translation></message>
+    <message><source>查找...</source><translation>Find...</translation></message>
+    <message><source>替换...</source><translation>Replace...</translation></message>
+    <message><source>转到行...</source><translation>Go to Line...</translation></message>
+    <message><source>标记全部匹配</source><translation>Mark All Matches</translation></message>
+    <message><source>显示折叠栏</source><translation>Show Fold Margin</translation></message>
+    <message><source>显示空白字符</source><translation>Show Whitespace</translation></message>
+    <message><source>显示缩进参考线</source><translation>Show Indent Guides</translation></message>
+    <message><source>高亮当前行</source><translation>Highlight Current Line</translation></message>
+    <message><source>折叠 / 展开当前块</source><translation>Fold / Unfold Current Block</translation></message>
+    <message><source>全部折叠</source><translation>Fold All</translation></message>
+    <message><source>全部展开</source><translation>Unfold All</translation></message>
+    <message><source>放大</source><translation>Zoom In</translation></message>
+    <message><source>缩小</source><translation>Zoom Out</translation></message>
+    <message><source>恢复默认缩放</source><translation>Reset Zoom</translation></message>
+    <message><source>浅色配色</source><translation>Light Theme</translation></message>
+    <message><source>深色配色</source><translation>Dark Theme</translation></message>
+    <message><source>最大化 / 还原</source><translation>Maximize / Restore</translation></message>
+    <message><source>SOUI 初始化失败：无法加载系统资源。</source><translation>Failed to initialize SOUI: unable to load system resources.</translation></message>
+    <message><source>无法读取文件：</source><translation>Unable to read file:</translation></message>
+    <message><source>文件编码无法识别：</source><translation>Unrecognized file encoding:</translation></message>
+    <message><source>内部错误：编辑器未初始化</source><translation>Internal error: editor not initialized</translation></message>
+    <message><source>编码转换失败</source><translation>Encoding conversion failed</translation></message>
+    <message><source>无法写入文件：</source><translation>Unable to write file:</translation></message>
+    <message><source>尚未指定文件名</source><translation>No file name specified</translation></message>
+    <message><source>所有支持的文件\0*.c;*.h;*.cpp;*.hpp;*.cc;*.cxx;*.cs;*.java;*.js;*.ts;*.css;*.html;*.xml;*.py;*.sql;*.lua;*.sh;*.bat;*.ps1;*.vb;*.pl;*.pas;*.md;*.json;*.ini;*.txt\0</source><translation>所有支持的文件\0*.c;*.h;*.cpp;*.hpp;*.cc;*.cxx;*.cs;*.java;*.js;*.ts;*.css;*.html;*.xml;*.py;*.sql;*.lua;*.sh;*.bat;*.ps1;*.vb;*.pl;*.pas;*.md;*.json;*.ini;*.txt\0</translation></message>
+    <message><source>所有文件 (*.*)\0*.*\0\0</source><translation>所有文件 (*.*)\0*.*\0\0</translation></message>
+    <message><source>新建 %d</source><translation>New %d</translation></message>
+    <message><source>打开失败</source><translation>Open failed</translation></message>
+    <message><source>保存失败</source><translation>Save failed</translation></message>
+    <message><source>是否保存对 </source><translation>Save changes to </translation></message>
+    <message><source> 的修改？</source><translation>?</translation></message>
+    <message><source>行 %d, 列 %d</source><translation>Line %d, Col %d</translation></message>
+    <message><source>选中 %d</source><translation>Sel %d</translation></message>
+    <message><source>长度 %d</source><translation>Length %d</translation></message>
+    <message><source>重新载入会丢弃未保存的修改，继续？</source><translation>Reloading will discard unsaved changes. Continue?</translation></message>
+    <message><source>重新载入失败</source><translation>Reload failed</translation></message>
+    <message><source>转到行</source><translation>Go to Line</translation></message>
+    <message><source>行号：</source><translation>Line:</translation></message>
+    <message><source>共标记 %d 处</source><translation>Marked %d occurrences</translation></message>
+    <message><source>基于 SOUI4 界面框架 + Scintilla 编辑引擎，&#10;</source><translation>Based on SOUI4 UI framework + Scintilla editor engine,&#10;</translation></message>
+    <message><source>支持 71 种语言的语法高亮、查找替换、多标签、&#10;</source><translation>Syntax highlighting for 71 languages, find/replace, multiple tabs,&#10;</translation></message>
+    <message><source>多编码读写与浅色/深色两套配色。</source><translation>multi-encoding I/O and light/dark themes.</translation></message>
+    <message><source>找不到指定的内容。</source><translation>Specified text not found.</translation></message>
+    <message><source>已替换 %d 处。</source><translation>Replaced %d occurrences.</translation></message>
+    <message><source>浅色</source><translation>Light</translation></message>
+    <message><source>深色</source><translation>Dark</translation></message>
+    <message><source>中文</source><translation>Chinese</translation></message>
+    <message><source>切换语言失败。</source><translation>Failed to switch language.</translation></message>
+  </context>
+    <message><source>查看左侧的标签</source><translation>View left tabs</translation></message>
+    <message><source>查看右侧的标签</source><translation>View right tabs</translation></message>
+    <message><source>打开的文件列表</source><translation>List open files</translation></message>
+</language>

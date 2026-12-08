@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1601" text="关于 CodeEditor" />
+</menuRoot>

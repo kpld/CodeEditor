@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menuRoot itemHeight="26" itemPadding="0,0,16,0" textMargin="8" maxWidth="340">
+  <menuItem id="1301" text="显示行号" />
+  <menuItem id="1318" check="1" text="显示工具栏(&amp;T)" />
+  <menuItem id="1319" check="1" text="显示状态栏(&amp;S)" />
+  <menuItem id="1312" text="显示折叠栏" />
+  <menuItem id="1302" text="自动换行" />
+  <menuItem id="1303" text="显示空白字符" />
+  <menuItem id="1304" text="显示缩进参考线" />
+  <menuItem id="1305" text="高亮当前行" />
+  <sep />
+  <menuItem id="1313" text="折叠 / 展开当前块" />
+  <menuItem id="1314" text="全部折叠" />
+  <menuItem id="1315" text="全部展开" />
+  <sep />
+  <menuItem id="1306" text="放大" />
+  <menuItem id="1307" text="缩小" />
+  <menuItem id="1308" text="恢复默认缩放" />
+  <sep />
+  <menuItem id="1309" text="浅色配色" />
+  <menuItem id="1310" text="深色配色" />
+  <sep />
+  <menuItem id="1311" text="最大化 / 还原" />
+  <sep />
+  <menuItem id="1316" text="中文" />
+  <menuItem id="1317" text="English" />
+</menuRoot>

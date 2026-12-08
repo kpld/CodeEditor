@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SOUI name="dlg_input" title="输入" width="440" height="190" resizable="0"
+      margin="5,5,5,5" minsize="380,170" trCtx="codeeditor">
+  <root colorBkgnd="#FFFFFF" colorBorder="#B4B4B4" margin="1,1,1,1" font="face:微软雅黑,size:15">
+    <window layout="vbox" size="-2,-2">
+
+      <caption size="-2,32" layout="hbox" gravity="center" colorBkgnd="#F0F0F0">
+        <text name="txt_dlg_title" size="0,-2" weight="1" padding="10,0,0,0"
+              align="left" valign="middle" colorText="#333333">输入</text>
+        <imgbtn id="4004" skin="_skin.sys.btn.close" animate="1" margin="0,0,2,0" />
+      </caption>
+
+      <window layout="vbox" padding="14,16,14,10" size="-2,0" weight="1">
+        <window size="-2,34" layout="hbox" gravity="center">
+          <text name="txt_prompt" text="内容：" size="84,-2" align="left" valign="middle" colorText="#333333" />
+          <window size="0,30" weight="1" skin="skin_edit" padding="1,1,1,1">
+            <edit name="edit_value" size="-2,-2" colorText="#333333" />
+          </window>
+        </window>
+      </window>
+
+      <window size="-2,54" layout="hbox" gravity="center" padding="0,0,14,0">
+        <window size="0,0" weight="1" />
+        <button id="6002" text="确定" size="92,32" skin="_skin.sys.btn.normal" />
+        <button id="6003" text="取消" size="92,32" skin="_skin.sys.btn.normal" margin="8,0,0,0" />
+      </window>
+
+    </window>
+  </root>
+</SOUI>

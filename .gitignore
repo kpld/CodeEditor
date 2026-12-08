@@ -1,0 +1,9 @@
+# SOUI4 dependency (clone separately, see README)
+/soui4/
+
+# Build output
+/build/
+/build-*/
+/bin/
+*.user
+.vs/

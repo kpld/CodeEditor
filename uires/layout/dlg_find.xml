@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SOUI name="dlg_find" title="查找" width="560" height="280" resizable="0"
+      margin="5,5,5,5" minsize="520,260" trCtx="codeeditor">
+  <root colorBkgnd="#FFFFFF" colorBorder="#B4B4B4" margin="1,1,1,1" font="face:微软雅黑,size:15">
+    <window layout="vbox" size="-2,-2">
+
+      <caption size="-2,32" layout="hbox" gravity="center" colorBkgnd="#F0F0F0">
+        <text name="txt_dlg_title" size="0,-2" weight="1" padding="10,0,0,0"
+              align="left" valign="middle" colorText="#333333">查找</text>
+        <imgbtn id="4004" skin="_skin.sys.btn.close" animate="1" margin="0,0,2,0" />
+      </caption>
+
+      <window layout="vbox" padding="14,14,14,10" size="-2,0" weight="1">
+        <window size="-2,34" layout="hbox" gravity="center">
+          <text text="查找内容：" size="92,-2" align="left" valign="middle" colorText="#333333" />
+          <window size="0,30" weight="1" skin="skin_edit" padding="1,1,1,1">
+            <edit name="edit_find" size="-2,-2" colorText="#333333" />
+          </window>
+        </window>
+        <window name="row_replace" size="-2,34" layout="hbox" gravity="center" margin="0,10,0,0">
+          <text text="替换为：" size="92,-2" align="left" valign="middle" colorText="#333333" />
+          <window size="0,30" weight="1" skin="skin_edit" padding="1,1,1,1">
+            <edit name="edit_replace" size="-2,-2" colorText="#333333" />
+          </window>
+        </window>
+        <window size="-2,32" layout="hbox" gravity="center" margin="92,12,0,0">
+          <check name="chk_case" text="区分大小写" size="116,-2" colorText="#333333" />
+          <check name="chk_whole" text="全字匹配" size="106,-2" colorText="#333333" />
+          <check name="chk_regex" text="正则表达式" size="116,-2" colorText="#333333" />
+        </window>
+      </window>
+
+      <window size="-2,54" layout="hbox" gravity="center" padding="0,0,14,0">
+        <window size="0,0" weight="1" />
+        <button id="5011" text="查找下一个" size="108,32" skin="_skin.sys.btn.normal" />
+        <button id="5012" text="查找上一个" size="108,32" skin="_skin.sys.btn.normal" margin="6,0,0,0" />
+        <button id="5013" name="btn_replace" text="替换" size="84,32" skin="_skin.sys.btn.normal" margin="6,0,0,0" />
+        <button id="5014" name="btn_replace_all" text="全部替换" size="96,32" skin="_skin.sys.btn.normal" margin="6,0,0,0" />
+        <button id="5015" text="关闭" size="84,32" skin="_skin.sys.btn.normal" margin="6,0,0,0" />
+      </window>
+
+    </window>
+  </root>
+</SOUI>

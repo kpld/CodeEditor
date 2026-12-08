@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <!-- 工具栏图标：一张 SVG 里横向排列 12 个 30x30 图标 -->
+  <imglist name="skin_tb_icons" src="svg:tb_icons" states="12" cacheSvg="1" filterLevel="high" />
+  <imglist name="skin_tb_sep" src="svg:tb_sep" states="1" />
+
+  <!-- 标题栏窗口按钮：纯色三态 + Segoe MDL2 字形（与 HexEditor 同一套做法，
+       不用位图图标 —— 位图在 125% DPI 下会被缩放插值，线条发虚） -->
+  <colorrect name="skin_caption_btn" cornerRadius="2"
+             normal="rgba(0,0,0,0)" normalBorder="rgba(0,0,0,0)"
+             hover="#e9edf2" hoverBorder="#dbe2ea"
+             pushdown="#dbe4ef" pushdownBorder="#c6d2de"
+             disable="#f0f0f0" disableBorder="#e0e0e0"/>
+  <colorrect name="skin_caption_close" cornerRadius="2"
+             normal="rgba(0,0,0,0)" normalBorder="rgba(0,0,0,0)"
+             hover="#e81123" hoverBorder="#e81123"
+             pushdown="#c50f1f" pushdownBorder="#c50f1f"
+             disable="#f0f0f0" disableBorder="#e0e0e0"/>
+  <colorrect name="skin_caption_btn_dark" cornerRadius="2"
+             normal="rgba(0,0,0,0)" normalBorder="rgba(0,0,0,0)"
+             hover="#3a3a3c" hoverBorder="#3a3a3c"
+             pushdown="#4a4a4d" pushdownBorder="#4a4a4d"
+             disable="#252526" disableBorder="#252526"/>
+  <colorrect name="skin_caption_close_dark" cornerRadius="2"
+             normal="rgba(0,0,0,0)" normalBorder="rgba(0,0,0,0)"
+             hover="#e81123" hoverBorder="#e81123"
+             pushdown="#c50f1f" pushdownBorder="#c50f1f"
+             disable="#252526" disableBorder="#252526"/>
+
+  <!-- 关于窗口按钮：浅蓝描边，亮/暗两套；同时供其它自绘对话框复用 -->
+  <colorrect name="skin_find_btn" cornerRadius="2" borderWidth="1"
+             normal="#FFFFFF" normalBorder="#99C8F5"
+             hover="#ECF5FF" hoverBorder="#6EB2F5"
+             pushdown="#B9DDFF" pushdownBorder="#4096E8"
+             disable="#F0F0F0" disableBorder="#D9D9D9" />
+  <colorrect name="skin_find_btn_dark" cornerRadius="2" borderWidth="1"
+             normal="#252526" normalBorder="#5A9BD4"
+             hover="#2F3A45" hoverBorder="#6EB2F5"
+             pushdown="#264864" pushdownBorder="#4096E8"
+             disable="#2A2A2E" disableBorder="#3A3A3E" />
+
+  <!-- 关于窗口 root 的 4px margin：自绘边框 + 阴影，Windows/Linux 同一套 -->
+  <shape name="skin_about_frame" shape="rectangle">
+    <size width="440" height="264" />
+    <corners radius="2" />
+    <solid color="#FFFFFF" />
+    <stroke style="solid" width="1" color="#9AA4B2" />
+    <shadow dx="0" dy="2" sigmaX="5" sigmaY="5" color="#66000000" />
+  </shape>
+  <shape name="skin_about_frame_dark" shape="rectangle">
+    <size width="440" height="264" />
+    <corners radius="2" />
+    <solid color="#252526" />
+    <stroke style="solid" width="1" color="#555558" />
+    <shadow dx="0" dy="2" sigmaX="6" sigmaY="6" color="#99000000" />
+  </shape>
+
+  <!-- 标题栏应用图标：用 SVG（Skia 渲染下 HICON 的 DrawIconEx 画不出来，改用位图/矢量） -->
+  <imglist name="skin_app_icon" src="svg:app_icon" states="1" />
+
+  <!-- 输入框边框：<edit> 自身不画边框，套一层带 1px 边框的 window 才能看见输入区 -->
+  <colorrect name="skin_edit" cornerRadius="2" borderWidth="1"
+             normal="#FFFFFF" normalBorder="#B4B4B4"
+             hover="#FFFFFF" hoverBorder="#7EB4E8"
+             pushdown="#FFFFFF" pushdownBorder="#B4B4B4"
+             disable="#F5F5F5" disableBorder="#DDDDDD" />
+
+  <!-- 工具栏按钮：扁平（无底），hover/push 才有底色，贴近 HexEditor 工具栏风格 -->
+  <colorrect name="skin_tb_btn" cornerRadius="3"
+             normal="rgba(0,0,0,0)" normalBorder="rgba(0,0,0,0)"
+             hover="#e9f1fb" hoverBorder="#bcd8f5"
+             pushdown="#d6e8fa" pushdownBorder="#a8cdf0"
+             disable="rgba(0,0,0,0)" disableBorder="rgba(0,0,0,0)" />
+
+  <!-- ======================= 深色主题外框 ======================= -->
+  <!-- 工具栏图标（浅色描边，深色底上才看得见） -->
+  <imglist name="skin_tb_icons_dark" src="svg:tb_icons_dark" states="12" cacheSvg="1" filterLevel="high" />
+
+  <!-- 标题栏窗口按钮（浅色字形，3 态：normal / hover / push） -->
+  <imglist name="skin_btn_min_dark" src="svg:btn_min_dark" states="3" margin-x="2" margin-y="2" />
+  <imglist name="skin_btn_max_dark" src="svg:btn_max_dark" states="3" margin-x="2" margin-y="2" />
+  <imglist name="skin_btn_restore_dark" src="svg:btn_restore_dark" states="3" margin-x="2" margin-y="2" />
+  <imglist name="skin_btn_close_dark" src="svg:btn_close_dark" states="3" margin-x="2" margin-y="2" />
+
+  <!-- 标签页：选中态走 PushDown，未选中走 Normal -->
+  <colorrect name="skin_tab_dark" cornerRadius="0"
+             normal="#2D2D2D" normalBorder="rgba(0,0,0,0)"
+             hover="#383838" hoverBorder="rgba(0,0,0,0)"
+             pushdown="#1E1E1E" pushdownBorder="rgba(0,0,0,0)"
+             disable="#2D2D2D" disableBorder="rgba(0,0,0,0)" />
+  <colorrect name="skin_tabpage_dark" cornerRadius="0"
+             normal="#1E1E1E" normalBorder="rgba(0,0,0,0)"
+             hover="#1E1E1E" hoverBorder="rgba(0,0,0,0)"
+             pushdown="#1E1E1E" pushdownBorder="rgba(0,0,0,0)"
+             disable="#1E1E1E" disableBorder="rgba(0,0,0,0)" />
+  <!-- 弹出菜单（SMenuEx）：条目底 / 分隔线 / 勾选 / 子菜单箭头 -->
+  <imgframe name="skin_menu_dark" src="svg:menu_skin_dark" states="2" margin="26,2,5,2"/>
+  <imgframe name="skin_menu_sep_dark" src="svg:menu_sep_dark" left="26"/>
+  <imglist name="skin_menu_check_dark" src="svg:menu_check_dark" states="3"/>
+  <imglist name="skin_menu_arrow_dark" src="svg:menu_arrow_dark" states="2"/>
+  <!-- 深色滚动条：SScintillaView 用 SOUI 皮肤滚动条，深色下换此皮肤（复用 SOUI 深色系统资源的同款 SVG） -->
+  <scrollbar name="skin_sb_dark" src="svg:scrollbar_dark" margin="3" hasgripper="0"/>
+</skin>

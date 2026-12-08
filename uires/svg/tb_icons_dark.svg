@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="20" viewBox="0 0 288 24">
+  <g fill="none" stroke="#D4D4D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- 0 新建 -->
+    <g transform="translate(0,0)">
+      <rect x="6" y="3.5" width="12" height="17" rx="1.5" />
+      <path d="M12 9.5v6M9 12.5h6" />
+    </g>
+
+    <!-- 1 打开 -->
+    <g transform="translate(24,0)">
+      <path d="M3.5 19V6h5.6l1.9 2.2H20V19z" />
+      <path d="M3.5 8.2H20" />
+    </g>
+
+    <!-- 2 保存 -->
+    <g transform="translate(48,0)">
+      <rect x="4.5" y="4.5" width="15" height="15" rx="1.5" />
+      <path d="M8.5 4.5v4.6h7V4.5" />
+      <rect x="8" y="13" width="8" height="6.5" rx="0.8" />
+    </g>
+
+    <!-- 3 撤销 -->
+    <g transform="translate(72,0)">
+      <path d="M7.5 9.5h7a4 4 0 0 1 0 8h-4" />
+      <path d="M10.2 6.4 7.1 9.5l3.1 3.1" />
+    </g>
+
+    <!-- 4 重做 -->
+    <g transform="translate(96,0)">
+      <path d="M16.5 9.5h-7a4 4 0 0 0 0 8h4" />
+      <path d="M13.8 6.4l3.1 3.1-3.1 3.1" />
+    </g>
+
+    <!-- 5 剪切 -->
+    <g transform="translate(120,0)">
+      <circle cx="7.4" cy="17.2" r="2" />
+      <circle cx="16.6" cy="17.2" r="2" />
+      <path d="M8.9 15.7 16.6 4M15.1 15.7 7.4 4" />
+    </g>
+
+    <!-- 6 复制 -->
+    <g transform="translate(144,0)">
+      <rect x="4.5" y="4.5" width="10.5" height="12.5" rx="1.5" />
+      <rect x="9" y="8" width="10.5" height="12.5" rx="1.5" />
+    </g>
+
+    <!-- 7 粘贴 -->
+    <g transform="translate(168,0)">
+      <path d="M8.6 6.6H6.4v13.9h11.2V6.6h-2.2" />
+      <rect x="9" y="4.3" width="6" height="3.6" rx="0.9" />
+      <path d="M9.2 11.6h5.6M9.2 15.4h3.8" />
+    </g>
+
+    <!-- 8 查找 -->
+    <g transform="translate(192,0)">
+      <circle cx="10.8" cy="10.4" r="5.6" />
+      <path d="M15.1 14.7 19.4 19" />
+    </g>
+
+    <!-- 9 替换 -->
+    <g transform="translate(216,0)">
+      <circle cx="9.8" cy="10.2" r="4.6" />
+      <path d="M13.2 13.6 17.2 17.6" />
+      <path d="M15.2 5.6h4.6M18.2 3.6l2 2-2 2" />
+    </g>
+
+    <!-- 10 自动换行 -->
+    <g transform="translate(240,0)">
+      <path d="M4 6.2h16" />
+      <path d="M4 11.2h11.6" />
+      <path d="M4 16.2h8" />
+      <path d="M15.6 11.2a2.9 2.9 0 0 1 0 5.8h-2.4" />
+      <path d="M15.2 14.9l-2.2 2.1 2.2 2.1" />
+    </g>
+
+    <!-- 11 行号 -->
+    <g transform="translate(264,0)">
+      <path d="M7 4.4v15.2" />
+      <path d="M11 7.2h9M11 12h9M11 16.8h9" />
+    </g>
+
+  </g>
+</svg>

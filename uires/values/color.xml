@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<color>
+  <clr_window value="#F0F0F0" />
+  <clr_content value="#FFFFFF" />
+  <clr_border value="#C8C8C8" />
+  <clr_text value="#333333" />
+  <clr_text_dim value="#777777" />
+  <clr_accent value="#1E90FF" />
+</color>

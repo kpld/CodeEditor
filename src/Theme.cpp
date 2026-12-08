@@ -1,0 +1,110 @@
+#include "stdafx.h"
+#include "Theme.h"
+
+namespace
+{
+// 浅色：贴近 Notepad++ 默认配色（绿注释 / 蓝关键字 / 橙数字 / 灰字符串）
+const STheme g_lightTheme = {
+    L"浅色",
+    false,
+    RGB(0xFF, 0xFF, 0xFF), // crBack
+    RGB(0x00, 0x00, 0x00), // crDefault
+    RGB(0xF0, 0xF0, 0xF0), // crMarginBack
+    RGB(0x80, 0x80, 0x80), // crMarginFore
+    RGB(0xE8, 0xF4, 0xFE), // crCaretLine
+    RGB(0x33, 0x99, 0xFF), // crSelectionBack
+    RGB(0x00, 0x00, 0x00), // crCaret
+    {
+        /* ROLE_DEFAULT     */ RGB(0x00, 0x00, 0x00),
+        /* ROLE_COMMENT     */ RGB(0x00, 0x80, 0x00),
+        /* ROLE_COMMENTDOC  */ RGB(0x00, 0x80, 0x00),
+        /* ROLE_KEYWORD     */ RGB(0x00, 0x00, 0xFF),
+        /* ROLE_KEYWORD2    */ RGB(0x80, 0x00, 0x80),
+        /* ROLE_TYPE        */ RGB(0x2B, 0x91, 0xAF),
+        /* ROLE_NUMBER      */ RGB(0xFF, 0x80, 0x00),
+        /* ROLE_STRING      */ RGB(0x80, 0x80, 0x80),
+        /* ROLE_CHAR        */ RGB(0x80, 0x80, 0x80),
+        /* ROLE_OPERATOR    */ RGB(0x00, 0x00, 0x00),
+        /* ROLE_PREPROC     */ RGB(0x80, 0x40, 0x00),
+        /* ROLE_FUNCTION    */ RGB(0x80, 0x00, 0xFF),
+        /* ROLE_VARIABLE    */ RGB(0x6A, 0x3E, 0x3E),
+        /* ROLE_CONSTANT    */ RGB(0x80, 0x00, 0x80),
+        /* ROLE_TAG         */ RGB(0x00, 0x00, 0xFF),
+        /* ROLE_ATTRIBUTE   */ RGB(0xFF, 0x00, 0x00),
+        /* ROLE_ENTITY      */ RGB(0xFF, 0x80, 0x00),
+        /* ROLE_HEADING     */ RGB(0x00, 0x00, 0x80),
+        /* ROLE_LINK        */ RGB(0x00, 0x00, 0xFF),
+        /* ROLE_ERROR       */ RGB(0xFF, 0x00, 0x00),
+        /* ROLE_ADDED       */ RGB(0x00, 0x80, 0x00),
+        /* ROLE_REMOVED     */ RGB(0xC0, 0x00, 0x00),
+    },
+    // 窗口外框：浅灰工具条风格
+    {
+        RGB(0xF0, 0xF0, 0xF0), // crWindow
+        RGB(0xFF, 0xFF, 0xFF), // crContent
+        RGB(0xB4, 0xB4, 0xB4), // crBorder
+        RGB(0x33, 0x33, 0x33), // crText
+        RGB(0x55, 0x55, 0x55), // crTextDim
+    }};
+
+// 深色：VS Code 暗色系，长时间阅读更舒适
+const STheme g_darkTheme = {
+    L"深色",
+    true,
+    RGB(0x1E, 0x1E, 0x1E), // crBack
+    RGB(0xD4, 0xD4, 0xD4), // crDefault
+    RGB(0x25, 0x25, 0x26), // crMarginBack
+    RGB(0x85, 0x85, 0x85), // crMarginFore
+    RGB(0x28, 0x28, 0x28), // crCaretLine
+    RGB(0x26, 0x4F, 0x78), // crSelectionBack
+    RGB(0xAE, 0xAF, 0xAD), // crCaret
+    {
+        /* ROLE_DEFAULT     */ RGB(0xD4, 0xD4, 0xD4),
+        /* ROLE_COMMENT     */ RGB(0x6A, 0x99, 0x55),
+        /* ROLE_COMMENTDOC  */ RGB(0x6A, 0x99, 0x55),
+        /* ROLE_KEYWORD     */ RGB(0x56, 0x9C, 0xD6),
+        /* ROLE_KEYWORD2    */ RGB(0xC5, 0x86, 0xC0),
+        /* ROLE_TYPE        */ RGB(0x4E, 0xC9, 0xB0),
+        /* ROLE_NUMBER      */ RGB(0xB5, 0xCE, 0xA8),
+        /* ROLE_STRING      */ RGB(0xCE, 0x91, 0x78),
+        /* ROLE_CHAR        */ RGB(0xCE, 0x91, 0x78),
+        /* ROLE_OPERATOR    */ RGB(0xD4, 0xD4, 0xD4),
+        /* ROLE_PREPROC     */ RGB(0xC5, 0x86, 0xC0),
+        /* ROLE_FUNCTION    */ RGB(0xDC, 0xDC, 0xAA),
+        /* ROLE_VARIABLE    */ RGB(0x9C, 0xDC, 0xFE),
+        /* ROLE_CONSTANT    */ RGB(0x56, 0x9C, 0xD6),
+        /* ROLE_TAG         */ RGB(0x56, 0x9C, 0xD6),
+        /* ROLE_ATTRIBUTE   */ RGB(0x9C, 0xDC, 0xFE),
+        /* ROLE_ENTITY      */ RGB(0xCE, 0x91, 0x78),
+        /* ROLE_HEADING     */ RGB(0x56, 0x9C, 0xD6),
+        /* ROLE_LINK        */ RGB(0x4F, 0xC1, 0xFF),
+        /* ROLE_ERROR       */ RGB(0xF4, 0x47, 0x47),
+        /* ROLE_ADDED       */ RGB(0x6A, 0x99, 0x55),
+        /* ROLE_REMOVED     */ RGB(0xF4, 0x47, 0x47),
+    },
+    // 窗口外框：VS Code 暗色工具条
+    {
+        RGB(0x25, 0x25, 0x26), // crWindow
+        RGB(0x1E, 0x1E, 0x1E), // crContent
+        RGB(0x3C, 0x3C, 0x3C), // crBorder
+        RGB(0xCC, 0xCC, 0xCC), // crText
+        RGB(0x9A, 0x9A, 0x9A), // crTextDim
+    }};
+
+const STheme* g_themes[] = {&g_lightTheme, &g_darkTheme};
+} // namespace
+
+namespace Theme
+{
+const STheme& Get(int nIndex)
+{
+    if (nIndex < 0 || nIndex >= GetCount())
+        nIndex = LIGHT;
+    return *g_themes[nIndex];
+}
+
+int GetCount()
+{
+    return (int)(sizeof(g_themes) / sizeof(g_themes[0]));
+}
+} // namespace Theme

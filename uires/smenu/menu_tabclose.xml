@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 文件标签右键菜单模板（SMenuEx 格式）。
+     条目在运行时 AppendMenu 加进去（「关闭 <文件名>」），这里只提供根节点。
+     注意标签名：SMenuEx 认的是 menuRoot / menuItem，不是 SMenu / item。 -->
+<menuRoot itemHeight="26" textOffset="8" iconBarWidth="24" iconSkin=""
+          maxWidth="360" minWidth="160" margin="2,2,2,2">
+</menuRoot>
