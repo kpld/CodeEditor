@@ -1,0 +1,64 @@
+name: CodeEditor linux (arm64)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch official SOUI4 + swinx
+        run: |
+          set -e
+          rm -rf soui4
+          git init soui4
+          git -C soui4 remote add origin https://github.com/soui4/soui.git
+          git -C soui4 fetch --depth 1 origin master
+          git -C soui4 checkout FETCH_HEAD
+          rm -rf soui4/swinx
+          git init soui4/swinx
+          git -C soui4/swinx remote add origin https://github.com/soui4/swinx.git
+          git -C soui4/swinx fetch --depth 1 origin master
+          git -C soui4/swinx checkout FETCH_HEAD
+
+      - name: Install deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build cmake pkg-config \
+            libxcb1-dev libxcb-render0-dev libgl1-mesa-dev libglu1-mesa-dev \
+            freeglut3-dev uuid-dev libasound2-dev libfontconfig1-dev \
+            libfreetype-dev libxkbcommon-dev libdbus-1-dev
+
+      - name: Configure
+        # 与 HexEditor arm64 一致：关掉 libpng 硬件优化路径
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPNG_HARDWARE_OPTIMIZATIONS=OFF
+
+      - name: Build
+        run: |
+          set -o pipefail
+          cmake --build build --target CodeEditor -j3 2>&1 | tee -a build.log
+
+      - name: Inspect
+        run: |
+          uname -m
+          file build/bin/CodeEditor
+          ls -lh build/bin/ | head -25
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: CodeEditor-linux-arm64
+          path: build/bin/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Logs on failure
+        if: failure()
+        run: |
+          set +e
+          grep -inE 'FAILED|: error:|fatal error|undefined reference|ninja: build stopped' build.log | head -25
+          tail -20 build.log
+          true
