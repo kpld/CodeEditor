@@ -5,6 +5,8 @@ English | [中文](README_CN.md)
 A text / code editor built with [SOUI4](https://github.com/soui4/soui) (a cross-platform C++ DirectUI framework; also mirrored on [Gitee](https://gitee.com/setoutsoft/soui4) for users in China).
 The editing surface is **Scintilla** — hosted in SOUI through its `SScintillaView` control — and syntax highlighting is done by Scintilla's own lexers, so the editor gets the same highlighting engine as Notepad++ / SciTE while the surrounding UI (tabs, menus, dialogs, themes) is pure SOUI and shared across Windows / Linux / macOS through SOUI's `swinx` adaptation layer.
 
+![CodeEditor main window — dark theme](screenshots/main-dark.png)
+
 ## 1. Features
 
 | Area | Capabilities |
@@ -17,7 +19,19 @@ The editing surface is **Scintilla** — hosted in SOUI through its `SScintillaV
 | Theming | Light / dark themes |
 | Languages | Chinese / English UI |
 
-## 2. Building
+## 2. Screenshots
+
+Code folding (light theme):
+
+![Code folding — light theme](screenshots/folding.png)
+
+Find dialog and Go to Line dialog:
+
+![Find dialog](screenshots/find.png)
+
+![Go to Line dialog](screenshots/goto-line.png)
+
+## 3. Building
 
 The editor links SOUI4 and the Scintilla library that ships inside SOUI4's `third-part/Scintilla`; the lexer sources under `src/lexers/` are compiled into the app.
 
@@ -47,7 +61,7 @@ cmake --build build --target CodeEditor -j$(nproc)
 
 The executable and the SOUI runtime libraries are written to `build/bin/`; the app's own resources live in `uires/` and are synced there automatically at build time.
 
-## 3. License
+## 4. License
 
 This project is released under the [MIT License](LICENSE).
 

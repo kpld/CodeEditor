@@ -5,6 +5,8 @@
 一个用 [SOUI4](https://gitee.com/setoutsoft/soui4)（跨平台 C++ DirectUI 框架，GitHub 镜像：[soui4/soui](https://github.com/soui4/soui)）写的文本 / 代码编辑器。
 编辑区控件是 **Scintilla**——通过 SOUI 的 `SScintillaView` 控件承载；语法高亮同样用 Scintilla 自带的 lexer 完成，等于拥有与 Notepad++ / SciTE 相同的着色引擎，而标签栏、菜单、对话框、主题等外围 UI 全部由 SOUI 实现，经 `swinx` 适配层共享于 Windows / Linux / macOS。
 
+![CodeEditor 主窗口——深色主题](screenshots/main-dark.png)
+
 ## 1. 功能
 
 | 方面 | 能力 |
@@ -17,7 +19,19 @@
 | 主题 | 浅色 / 深色主题 |
 | 界面语言 | 中文 / 英文 |
 
-## 2. 构建
+## 2. 截图
+
+代码折叠（浅色主题）：
+
+![代码折叠——浅色主题](screenshots/folding.png)
+
+查找对话框与转到行对话框：
+
+![查找对话框](screenshots/find.png)
+
+![转到行对话框](screenshots/goto-line.png)
+
+## 3. 构建
 
 本工程链接 SOUI4 以及 SOUI4 `third-part/Scintilla` 中自带的 Scintilla 库；`src/lexers/` 下的 lexer 源码直接编进主程序。
 
@@ -47,7 +61,7 @@ cmake --build build --target CodeEditor -j$(nproc)
 
 可执行文件与 SOUI 运行时库输出到 `build/bin/`；应用资源在 `uires/`，构建时自动同步过去。
 
-## 3. 许可
+## 4. 许可
 
 本项目以 [MIT 许可证](LICENSE) 发布。
 
